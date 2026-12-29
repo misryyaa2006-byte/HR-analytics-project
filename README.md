@@ -163,8 +163,6 @@ and explore employee attrition through interactive visualizations. It
 provides a foundation for data-informed HR discussions and further
 analysis of employee retention.
 
+
 ------------------------------------------------------------------------
 
-*Note: Update this README with the dataset source, reporting period,
-exact data-cleaning steps, and any DAX measures used before publishing
-the project to a public portfolio or GitHub repository.*
